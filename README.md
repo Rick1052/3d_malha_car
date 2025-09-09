@@ -52,6 +52,7 @@ python check_opengl.py
 ```
 python main.py
 ```
+---
 
 ## 6️⃣ Possíveis erros
     - GLFW Error: The driver does not appear to support OpenGL
@@ -59,3 +60,5 @@ python main.py
 
     - Malha não tem faces triangulares
     - → Reexporte o modelo no Blender/FreeCAD marcando Triangulate Faces.
+
+---
