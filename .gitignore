@@ -1,0 +1,8 @@
+# Ignorar ambiente virtual
+venv311/
+
+# Ignorar caches do Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
